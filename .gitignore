@@ -218,3 +218,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/raw/
+*.duckdb
+data/raw/bus/*
+data/raw/rail/*
