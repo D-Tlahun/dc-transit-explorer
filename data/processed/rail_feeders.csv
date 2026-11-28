@@ -1,0 +1,99 @@
+station_id,stop_name,bus_stops,bus_routes,bus_peak_trips_hr,bus_eve_trips_hr,rail_peak_trips_hr,rail_eve_trips_hr
+STN_A01_C01,Metro Center,27,18,135.0,78.8,60.7,43.0
+STN_A02,Farragut North,25,11,101.0,64.0,25.3,16.3
+STN_A03,Dupont Circle,17,7,44.0,31.3,25.3,16.3
+STN_A04,Woodley Park,11,3,26.3,20.5,24.7,16.3
+STN_A05,Cleveland Park,12,4,29.3,19.3,25.3,16.3
+STN_A06,Van Ness-UDC,8,3,19.3,11.3,25.0,16.3
+STN_A07,Tenleytown-AU,12,8,51.3,33.5,24.7,16.3
+STN_A08,Friendship Heights,10,5,31.7,17.8,25.3,16.3
+STN_A09,Bethesda,12,3,21.0,15.0,24.7,16.0
+STN_A10,Medical Center,3,1,11.0,6.8,25.0,16.0
+STN_A11,Grosvenor-Strathmore,0,0,0.0,0.0,25.0,16.0
+STN_A12,North Bethesda,1,2,8.0,4.5,24.7,16.0
+STN_A13,Twinbrook,3,1,7.3,4.8,25.0,15.8
+STN_A14,Rockville,3,1,4.0,0.3,24.3,15.8
+STN_A15,Shady Grove,0,0,0.0,0.0,24.7,15.8
+STN_B01_F01,Gallery Place,19,13,105.3,75.5,64.7,51.8
+STN_B02,Judiciary Sq,7,3,20.0,16.8,25.3,16.0
+STN_B03,Union Station,22,9,72.7,49.5,25.3,16.3
+STN_B04,Rhode Island Av,13,7,45.3,32.0,26.0,16.3
+STN_B05,Brookland-CUA,20,6,41.7,34.3,25.7,16.3
+STN_B06_E06,Fort Totten,11,11,65.3,36.5,55.3,42.8
+STN_B07,Takoma,9,5,33.0,13.3,25.7,16.0
+STN_B08,Silver Spring,21,10,90.3,61.0,25.3,16.0
+STN_B09,Forest Glen,2,1,14.7,8.3,25.7,16.0
+STN_B10,Wheaton,9,3,33.0,19.3,25.3,15.8
+STN_B11,Glenmont,5,4,17.7,10.5,25.7,15.8
+STN_B35,NoMa-Gallaudet U,5,2,14.7,10.5,24.7,16.3
+STN_C02,McPherson Sq,26,15,125.7,74.5,35.7,27.3
+STN_C03,Farragut West,21,10,82.3,52.5,35.3,27.5
+STN_C04,Foggy Bottom-GWU,14,7,46.0,27.0,35.3,27.5
+STN_C05,Rosslyn,7,3,15.7,12.3,36.0,27.3
+STN_C06,Arlington Cemetery,0,0,0.0,0.0,11.7,0.0
+STN_C07,Pentagon,11,12,50.3,13.8,31.7,27.0
+STN_C08,Pentagon City,12,5,38.7,22.5,31.7,27.0
+STN_C09,Crystal City,10,5,37.0,19.0,32.0,26.8
+STN_C10,Ronald Reagan Washington National Airport,0,0,0.0,0.0,31.7,27.0
+STN_C11,Potomac Yard,7,2,18.0,10.8,31.3,26.8
+STN_C12,Braddock Rd,11,3,18.3,11.5,31.7,26.5
+STN_C13,King St-Old Town,8,6,30.3,21.3,31.7,26.5
+STN_C14,Eisenhower Av,5,2,11.0,8.0,20.3,17.3
+STN_C15,Huntington,6,2,10.7,7.0,20.0,17.3
+STN_D01,Federal Triangle,16,13,99.0,61.0,35.7,26.8
+STN_D02,Smithsonian,7,4,15.3,6.5,35.7,27.0
+STN_D03_F03,L'Enfant Plaza,9,8,16.7,12.8,76.3,62.3
+STN_D04,Federal Center SW,5,7,27.7,20.5,36.0,26.8
+STN_D05,Capitol South,6,2,14.3,10.8,35.7,27.0
+STN_D06,Eastern Market,11,4,30.3,23.5,35.3,27.0
+STN_D07,Potomac Av,11,6,48.7,34.8,35.7,26.8
+STN_D08,Stadium-Armory,5,3,22.3,16.3,35.3,26.5
+STN_D09,Minnesota Av,15,6,59.0,46.3,18.0,13.3
+STN_D10,Deanwood,14,6,29.7,23.8,18.0,13.0
+STN_D11,Cheverly,0,0,0.0,0.0,17.7,13.0
+STN_D12,Landover,2,1,6.0,4.8,17.7,12.8
+STN_D13,New Carrollton,11,10,58.3,37.0,17.7,13.0
+STN_E01,Mt Vernon Sq,12,3,27.7,22.0,39.7,35.5
+STN_E02,Shaw-Howard U,20,6,51.3,38.5,30.0,26.8
+STN_E03,U St,14,6,53.3,29.8,30.0,27.0
+STN_E04,Columbia Heights,17,7,74.7,42.5,30.0,26.8
+STN_E05,Georgia Av-Petworth,14,6,49.0,36.8,30.0,26.5
+STN_E07,West Hyattsville,11,4,21.7,16.0,30.0,26.3
+STN_E08,Hyattsville Crossing,16,7,39.3,26.0,30.0,26.0
+STN_E09,College Park-U of Md,6,4,15.7,11.5,30.0,26.0
+STN_E10,Greenbelt,5,5,18.7,11.5,30.0,25.8
+STN_F02,Archives,25,10,81.7,58.5,40.0,35.8
+STN_F04,Waterfront,10,3,25.3,15.8,20.0,17.5
+STN_F05,Navy Yard-Ballpark,5,3,23.7,18.8,20.0,17.8
+STN_F06,Anacostia,17,12,95.3,73.5,20.0,17.3
+STN_F07,Congress Heights,10,4,36.7,28.5,20.0,17.3
+STN_F08,Southern Av,15,7,43.3,26.5,20.0,17.0
+STN_F09,Naylor Rd,5,4,24.0,17.0,20.0,17.0
+STN_F10,Suitland,9,8,45.0,34.3,19.7,17.3
+STN_F11,Branch Av,3,1,5.0,2.3,20.0,16.8
+STN_G01,Benning Rd,19,6,41.3,29.3,17.7,13.3
+STN_G02,Capitol Heights,6,4,27.7,17.8,17.7,13.3
+STN_G03,Addison Rd,7,3,18.0,10.0,17.7,13.5
+STN_G04,Morgan Blvd,7,2,7.7,5.8,18.0,13.3
+STN_G05,Downtown Largo,13,4,17.0,10.0,17.7,13.3
+STN_J02,Van Dorn St,3,2,7.7,5.3,12.0,9.0
+STN_J03,Franconia-Springfield,0,0,0.0,0.0,11.7,9.0
+STN_K01,Court House,12,2,12.3,9.8,23.7,18.0
+STN_K02,Clarendon,9,2,12.0,8.0,24.0,17.8
+STN_K03,Virginia Sq-GMU,6,2,12.0,7.8,24.0,17.8
+STN_K04,Ballston-MU,24,8,39.0,28.3,23.3,17.8
+STN_K05,East Falls Church,7,3,17.0,10.3,24.0,17.5
+STN_K06,West Falls Church,2,1,9.7,6.3,12.0,8.8
+STN_K07,Dunn Loring,3,2,7.7,6.8,11.7,8.5
+STN_K08,Vienna,6,3,9.3,9.0,12.0,8.5
+STN_N01,McLean,2,1,3.7,2.8,12.0,8.8
+STN_N02,Tysons,3,2,13.0,9.3,11.7,8.8
+STN_N03,Greensboro,0,0,0.0,0.0,12.0,8.5
+STN_N04,Spring Hill,0,0,0.0,0.0,12.0,8.5
+STN_N06,Wiehle-Reston East,0,0,0.0,0.0,12.0,8.5
+STN_N07,Reston Town Center,0,0,0.0,0.0,11.7,8.5
+STN_N08,Herndon,0,0,0.0,0.0,11.7,8.3
+STN_N09,Innovation Center,0,0,0.0,0.0,11.7,8.5
+STN_N10,Washington Dulles International Airport,0,0,0.0,0.0,11.7,8.5
+STN_N11,Loudoun Gateway,0,0,0.0,0.0,11.7,8.3
+STN_N12,Ashburn,0,0,0.0,0.0,11.7,8.3
