@@ -23,3 +23,14 @@ Method: for each of DC's 206 census tracts, I counted distinct weekday trips (pe
 - Dense tracts such as 77.03 (7,078 residents, 18,010 per sq mi) have 44 bus stops nearby but only about 39 trips per hour at the peak: the stops exist, the frequency does not.
 
 Caveats: distances are straight-line from the tract center. The 800 m circle covers about 0.78 sq mi, so larger tracts (13.01, 15, 73.01) can show zero service even when stops exist near their edges. Scheduled service only. TODO: add neighborhood names after checking the tract map.
+
+## 3. Metrobus feeds DC-area rail stations unevenly: the busiest rail hubs get a thin bus feed
+
+Method: for the 45 rail stations within 1.5 km of a DC tract center (this includes a few border stations such as Rosslyn, Silver Spring and Naylor Rd), I counted distinct weekday Metrobus trips at stops within 400 m of the station.
+
+- Every one of the 45 stations has at least one Metrobus route within 400 m. The median station has 6 routes and 41.7 bus trips/hr at the peak, falling to 28.5 in the evening (-32%).
+- The biggest hubs are Metro Center (18 routes, 135 bus trips/hr at the peak), McPherson Sq (126) and Gallery Place (105).
+- Some stations get a thin bus feed relative to their rail service: L'Enfant Plaza has the most rail service of any station (76.3 trips/hr at the peak) but 16.7 bus trips/hr; Capitol South has 35.7 rail vs 14.3 bus; Rosslyn 36.0 vs 15.7; NoMa-Gallaudet U 24.7 vs 14.7.
+- Smithsonian's bus feed falls from 15.3 trips/hr at the peak to 6.5 in the evening (-58%), the steepest drop of any DC-area station.
+
+Caveats: Metrobus only. DC Circulator, Arlington Transit and other operators are not in this feed, so downtown stations are likely understated. Distances are straight-line.
